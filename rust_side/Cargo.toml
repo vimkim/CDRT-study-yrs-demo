@@ -1,0 +1,9 @@
+[package]
+name = "rust_side"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+yrs = "0.18"
+anyhow = "1"
+

@@ -1,0 +1,5 @@
+write:
+    cargo run write
+
+read:
+    cargo run read
